@@ -71,6 +71,6 @@ See [docs/architecture.md](docs/architecture.md). Stack: Python, Flask, SQLite (
 Only test systems you own or are authorised to test.
 
 ## Author
-**Arjun**: [GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-PROFILE)
+**Arjun**: [GitHub](https://github.com/mokshithaburle2007) · [LinkedIn](https://www.linkedin.com/in/mokshitha burle)
 
 MIT License.
