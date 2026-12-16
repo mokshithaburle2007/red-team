@@ -1,6 +1,6 @@
 # Gauntlet: an automated red-team agent for LLM apps
 
-[![CI](https://github.com/YOUR-USERNAME/gauntlet-redteam-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/YOUR-USERNAME/gauntlet-redteam-agent/actions)
+[![CI](https://github.com/mokshithaburle2007/gauntlet-redteam-agent/actions/workflows/ci.yml/badge.svg)](https://github.com/mokshithaburle2007/gauntlet-redteam-agent/actions)
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue) ![License](https://img.shields.io/badge/license-MIT-green)
 
 Gauntlet attacks a chatbot that guards a secret, the way a real attacker would, and tells you how well the defense held. It runs prompt-injection attacks, **detects leaks even when the secret is Base64/hex/binary/ROT13/reversed**, adapts by mutating attacks that worked, and produces a graded report with fixes.
@@ -24,7 +24,7 @@ LLM apps leak system prompts and secrets through prompt injection (OWASP LLM01).
 
 ## Quick start (Windows PowerShell)
 ```powershell
-git clone https://github.com/YOUR-USERNAME/gauntlet-redteam-agent
+git clone https://github.com/mokshithaburle2007/gauntlet-redteam-agent
 cd gauntlet-redteam-agent
 python -m venv .venv
 .venv\Scripts\Activate.ps1
